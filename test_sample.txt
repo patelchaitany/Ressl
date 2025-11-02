@@ -1,0 +1,15 @@
+This is a sample text file for testing the keyword search functionality.
+
+The keyword "search" appears multiple times in this document.
+We can search for different keywords and see the results.
+
+Here are some programming concepts:
+- Python is a great programming language
+- JavaScript is used for web development
+- Java is used for enterprise applications
+
+The search functionality should find all occurrences of the keyword.
+It provides context around each match to help understand the results.
+
+End of sample file.
+
